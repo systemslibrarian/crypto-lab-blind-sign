@@ -81,27 +81,6 @@ body {
 
 img, svg { display: block; max-width: 100%; }
 
-/* ── Skip link ──────────────────────────────────────────────── */
-.skip-link {
-  position: absolute;
-  top: -200%;
-  left: var(--space-4);
-  z-index: 9999;
-  background-color: var(--color-primary);
-  color: var(--color-bg);
-  padding: var(--space-2) var(--space-6);
-  border-radius: var(--radius-md);
-  font-weight: 700;
-  text-decoration: none;
-  font-size: 0.875rem;
-}
-
-.skip-link:focus {
-  top: var(--space-2);
-  outline: 3px solid var(--color-focus);
-  outline-offset: 2px;
-}
-
 /* ── Focus styles (WCAG 2.1 AA 3:1 minimum) ────────────────── */
 :focus-visible {
   outline: 3px solid var(--color-focus);

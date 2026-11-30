@@ -227,3 +227,19 @@ for (const theme of ['dark'] as const) {
     await scan(page, `${theme} / every exhibit driven / 380px`);
   });
 }
+
+for (const width of [320, 1280]) {
+  test(`the first keyboard stop skips into the lesson at ${width}px`, async ({ page }) => {
+    await useReducedMotion(page);
+    await page.setViewportSize({ width, height: 800 });
+    await page.goto('.');
+    const skip = page.getByRole('link', { name: 'Skip to main content', exact: true });
+    await expect(skip).toHaveCount(1);
+    await page.keyboard.press('Tab');
+    await expect(skip).toBeFocused();
+    await page.keyboard.press('Enter');
+    await expect(page.getByRole('main')).toBeFocused();
+    await page.keyboard.press('Tab');
+    await expect(page.locator('#protocol')).toBeFocused();
+  });
+}
