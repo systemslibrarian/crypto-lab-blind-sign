@@ -27,6 +27,8 @@ The protocol exhibit runs blind → sign → unblind → verify **one real step 
 
 This is a delayed-target RSA setting, distinct from the one-more-RSA assumption used in the RFC 9474 proof. The paper does not invalidate that proof, but the proof does not by itself quantify this separate oracle-assisted threat. Ordinary padded RSA-PSS signing without a raw signing oracle is outside the attack model. For an interactive explanation, see [RSA Forge](https://systemslibrarian.github.io/crypto-lab-rsa-forge/#oracle-without-factoring); this lab shows the issuance primitive, not the full-scale attack. The authors suggest shorter issuer-key epochs, larger keys, and eventually protocols with suitable zero-knowledge proofs or post-quantum replacements; these are deployment considerations, not changes to this educational implementation.
 
+Quantum computers already exist. Q-Day would require a much larger, fault-tolerant machine able to compromise deployed public-key systems. The research discussed here concerns a separate risk on ordinary computers.
+
 ## Blind Schnorr concurrency and new research
 
 Exhibit 6 implements the textbook, one-commitment blind Schnorr protocol over Ed25519. It remains vulnerable to ROS attacks under concurrent issuance; the comparison table describes this implementation, not every blind Schnorr variant. Limiting concurrency is not a general production-security guarantee.
