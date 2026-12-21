@@ -78,3 +78,14 @@ Use a supported Node runtime (Node24 is used by CI) and `npm ci` for the locked 
 *Part of the [Crypto Lab](https://crypto-lab.systemslibrarian.dev/) suite.*
 
 *"So whether you eat or drink or whatever you do, do it all for the glory of God." — 1 Corinthians 10:31*
+
+## Further reading
+
+<!-- BEGIN GENERATED FURTHER READING -->
+
+- **RSA blind signatures.** F. Denis, F. Jacobs, C. A. Wood. RSA Blind Signatures. RFC 9474, 2023. [doi:10.17487/RFC9474](https://doi.org/10.17487/RFC9474). The published RSA blind-signature protocol specification.
+- **RSA-PSS primitive.** K. Moriarty (editor), B. Kaliski, J. Jonsson, A. Rusch. PKCS #1: RSA Cryptography Specifications Version 2.2. RFC 8017, RFC Editor, 2016. [doi:10.17487/RFC8017](https://doi.org/10.17487/RFC8017). The RSA signature encoding and verification specification used with the blind-signature profile.
+
+<!-- END GENERATED FURTHER READING -->
+
+The page and this list share `src/reading.json`. Run `npm run reading:write` in the application directory after editing it; the build runs `npm run reading:check`. [The verification record](docs/doi-verification.json) records bibliographic metadata and editions. Existing cryptographic code and dated research claims are unchanged.

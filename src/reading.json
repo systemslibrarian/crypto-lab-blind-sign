@@ -1,0 +1,18 @@
+[
+  {
+    "citation": "F. Denis, F. Jacobs, C. A. Wood. RSA Blind Signatures. RFC 9474, 2023.",
+    "doi": "10.17487/RFC9474",
+    "catalogId": "CL30833",
+    "checkedUtc": "2026-12-21",
+    "label": "RSA blind signatures",
+    "note": "The published RSA blind-signature protocol specification."
+  },
+  {
+    "label": "RSA-PSS primitive",
+    "citation": "K. Moriarty (editor), B. Kaliski, J. Jonsson, A. Rusch. PKCS #1: RSA Cryptography Specifications Version 2.2. RFC 8017, RFC Editor, 2016.",
+    "doi": "10.17487/RFC8017",
+    "catalogId": "CL18904",
+    "checkedUtc": "2026-12-21",
+    "note": "The RSA signature encoding and verification specification used with the blind-signature profile."
+  }
+]

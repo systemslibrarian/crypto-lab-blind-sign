@@ -1,0 +1,48 @@
+{
+  "checkedUtc": "2026-12-21T13:00:23.545293+00:00",
+  "scope": "Bibliographic DOI, author and edition checks for defining constructions and secure-implementation standards. No changes to cryptographic algorithms, attack exercises, hardness estimates or existing research claims; rollout acceptance states unchanged.",
+  "records": [
+    {
+      "doi": "10.17487/RFC9474",
+      "crossrefDoi": "10.17487/rfc9474",
+      "title": "RSA Blind Signatures",
+      "authors": [
+        "F. Denis",
+        "F. Jacobs",
+        "C. A. Wood"
+      ],
+      "year": 2023,
+      "publisher": "RFC Editor",
+      "officialSource": "https://www.rfc-editor.org/info/rfc9474",
+      "crossrefSource": "https://api.crossref.org/works/10.17487/RFC9474",
+      "primaryMetadataSource": "https://www.rfc-editor.org/rfc/rfc9474.txt",
+      "catalogId": "CL30833",
+      "catalogRowAtCheck": 57160,
+      "citation": "F. Denis, F. Jacobs, C. A. Wood. RSA Blind Signatures. RFC 9474, 2023."
+    },
+    {
+      "catalogId": "CL18904",
+      "catalogRowAtCheck": 43937,
+      "doi": "10.17487/RFC8017",
+      "crossrefDoi": "10.17487/rfc8017",
+      "title": [
+        "PKCS #1: RSA Cryptography Specifications Version 2.2"
+      ],
+      "subtitle": [],
+      "authors": [
+        "B. Kaliski",
+        "J. Jonsson",
+        "A. Rusch"
+      ],
+      "editors": [
+        "K. Moriarty"
+      ],
+      "year": 2016,
+      "publisher": "RFC Editor",
+      "crossrefPages": null,
+      "officialSource": "https://www.rfc-editor.org/info/rfc8017",
+      "crossrefSource": "https://api.crossref.org/works/10.17487/RFC8017",
+      "note": "Crossref lists K. Moriarty as editor, separately from the three authors; the visible citation preserves that role."
+    }
+  ]
+}
