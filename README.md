@@ -85,6 +85,8 @@ Use a supported Node runtime (Node24 is used by CI) and `npm ci` for the locked 
 
 - **RSA blind signatures.** F. Denis, F. Jacobs, C. A. Wood. RSA Blind Signatures. RFC 9474, 2023. [doi:10.17487/RFC9474](https://doi.org/10.17487/RFC9474). The published RSA blind-signature protocol specification.
 - **RSA-PSS primitive.** K. Moriarty (editor), B. Kaliski, J. Jonsson, A. Rusch. PKCS #1: RSA Cryptography Specifications Version 2.2. RFC 8017, RFC Editor, 2016. [doi:10.17487/RFC8017](https://doi.org/10.17487/RFC8017). The RSA signature encoding and verification specification used with the blind-signature profile.
+- **Original blind-signature construction.** David Chaum. Blind Signatures for Untraceable Payments. Advances in Cryptology — Proceedings of CRYPTO 82, pp. 199–203, 1983. [doi:10.1007/978-1-4757-0602-4_18](https://doi.org/10.1007/978-1-4757-0602-4_18). Chaum’s original blind-signature construction supplies the foundation for obtaining a signature while hiding its message during issuance and for the e-cash learning path. The separate RFC 9474 reference defines the modern blind RSA-PSS profile actually implemented here.
+- **SHA-256 function specification.** National Institute of Standards and Technology (US). Secure Hash Standard (SHS). FIPS 180-4, NIST, 2015. [doi:10.6028/NIST.FIPS.180-4](https://doi.org/10.6028/NIST.FIPS.180-4). Defines SHA-384, used by this lab’s RFC 9474 RSA-PSS encoding. The signature padding and blind-signing protocol are separately specified by RFC 8017 and RFC 9474.
 
 <!-- END GENERATED FURTHER READING -->
 

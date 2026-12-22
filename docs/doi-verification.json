@@ -1,5 +1,5 @@
 {
-  "checkedUtc": "2026-12-21T13:00:23.545293+00:00",
+  "checkedUtc": "2026-12-22T01:48:05.580640+00:00",
   "scope": "Bibliographic DOI, author and edition checks for defining constructions and secure-implementation standards. No changes to cryptographic algorithms, attack exercises, hardness estimates or existing research claims; rollout acceptance states unchanged.",
   "records": [
     {
@@ -43,6 +43,82 @@
       "officialSource": "https://www.rfc-editor.org/info/rfc8017",
       "crossrefSource": "https://api.crossref.org/works/10.17487/RFC8017",
       "note": "Crossref lists K. Moriarty as editor, separately from the three authors; the visible citation preserves that role."
+    },
+    {
+      "doi": "10.1007/978-1-4757-0602-4_18",
+      "crossrefDoi": "10.1007/978-1-4757-0602-4_18",
+      "title": "Blind Signatures for Untraceable Payments",
+      "authors": [
+        "David Chaum"
+      ],
+      "editors": [],
+      "year": 1983,
+      "publisher": "Springer US",
+      "citation": "David Chaum. Blind Signatures for Untraceable Payments. Advances in Cryptology — Proceedings of CRYPTO 82, pp. 199–203, 1983.",
+      "officialSource": "https://link.springer.com/chapter/10.1007/978-1-4757-0602-4_18",
+      "crossrefSource": "https://api.crossref.org/works/10.1007/978-1-4757-0602-4_18",
+      "catalogId": "CL29762",
+      "checkedUtc": "2026-12-22T01:48:05.580332+00:00",
+      "editionNote": "CRYPTO 1982 proceedings published in 1983; this DOI identifies the proceedings chapter.",
+      "catalogRowAtCheck": 55749,
+      "catalogIdentityStatus": "Current Master Catalog DOI matched to the separately verified published edition; catalog/preprint byte equivalence is not inferred."
+    },
+    {
+      "doi": "10.6028/NIST.FIPS.180-4",
+      "crossrefDoi": "10.6028/nist.fips.180-4",
+      "title": "Secure Hash Standard (SHS)",
+      "authors": [
+        "National Institute of Standards and Technology (US)"
+      ],
+      "editors": [],
+      "year": 2015,
+      "publisher": "National Institute of Standards and Technology (U.S.)",
+      "citation": "National Institute of Standards and Technology (US). Secure Hash Standard (SHS). FIPS 180-4, NIST, 2015.",
+      "officialSource": "https://csrc.nist.gov/pubs/fips/180-4/upd1/final",
+      "crossrefSource": "https://api.crossref.org/works/10.6028/NIST.FIPS.180-4",
+      "catalogId": "CL18621",
+      "checkedUtc": "2026-12-22T01:48:05.580631+00:00",
+      "catalogRowAtCheck": 43654,
+      "catalogIdentityStatus": "Exact DOI and title matched against the current Master Catalog on 2026-12-22."
     }
-  ]
+  ],
+  "catalogSelection": {
+    "checkedUtc": "2026-12-22T01:48:05.580638+00:00",
+    "method": "Direct fit to the existing construction and secure implementation, preferring original publications and normative standards; venue and catalog review status considered. Bibliographic selection does not confer scientific review credit.",
+    "records": [
+      {
+        "doi": "10.17487/RFC9474",
+        "catalogId": "CL30833",
+        "catalogRowAtCheck": 57160,
+        "catalogReviewStatusAtCheck": "Not reviewed",
+        "identityStatus": "Current catalog title and author identity matched to the separately verified RFC publication and DOI; the catalog DOI field is empty.",
+        "selectionReason": "The published RSA blind-signature protocol specification."
+      },
+      {
+        "doi": "10.17487/RFC8017",
+        "catalogId": "CL18904",
+        "catalogRowAtCheck": 43937,
+        "catalogReviewStatusAtCheck": "Not reviewed",
+        "identityStatus": "Current Master Catalog DOI matched to the separately verified published edition; catalog/preprint byte equivalence is not inferred.",
+        "selectionReason": "The RSA signature encoding and verification specification used with the blind-signature profile."
+      },
+      {
+        "doi": "10.1007/978-1-4757-0602-4_18",
+        "catalogId": "CL29762",
+        "catalogRowAtCheck": 55749,
+        "catalogReviewStatusAtCheck": "Not reviewed",
+        "identityStatus": "Current Master Catalog DOI matched to the separately verified published edition; catalog/preprint byte equivalence is not inferred.",
+        "selectionReason": "Chaum’s original blind-signature construction supplies the foundation for obtaining a signature while hiding its message during issuance and for the e-cash learning path. The separate RFC 9474 reference defines the modern blind RSA-PSS profile actually implemented here."
+      },
+      {
+        "doi": "10.6028/NIST.FIPS.180-4",
+        "catalogId": "CL18621",
+        "catalogRowAtCheck": 43654,
+        "catalogReviewStatusAtCheck": "Reviewed",
+        "identityStatus": "Exact DOI and title matched against the current Master Catalog on 2026-12-22.",
+        "selectionReason": "Defines SHA-384, used by this lab’s RFC 9474 RSA-PSS encoding. The signature padding and blind-signing protocol are separately specified by RFC 8017 and RFC 9474."
+      }
+    ]
+  },
+  "enrichmentScope": "Minimum-four current catalog work selection for secure protocol components and original cipher/signature constructions. Normative component scopes and distinct editions explicit; no attack development, hardness assessment or scientific acceptance changes."
 }
