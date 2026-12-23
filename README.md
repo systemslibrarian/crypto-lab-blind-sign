@@ -59,13 +59,6 @@ npm install
 npm run dev
 ```
 
-## Related Demos
-- [crypto-lab-ring-sign](https://systemslibrarian.github.io/crypto-lab-ring-sign/) — another privacy-preserving signature, providing signer anonymity and unlinkability via ring signatures.
-- [crypto-lab-rsa-forge](https://systemslibrarian.github.io/crypto-lab-rsa-forge/) — the RSA primitive (OAEP/PSS/PKCS#1) underlying the RSA blind signature construction.
-- [crypto-lab-ed25519-forge](https://systemslibrarian.github.io/crypto-lab-ed25519-forge/) — the EdDSA/Schnorr signature scheme that the Schnorr-blind exhibit builds on.
-- [crypto-lab-pairing-gate](https://systemslibrarian.github.io/crypto-lab-pairing-gate/) — BLS signatures, another advanced signature primitive with aggregation.
-- [crypto-lab-psi-gate](https://systemslibrarian.github.io/crypto-lab-psi-gate/) — privacy-preserving protocol over ristretto255 in the same unlinkability family.
-
 ## Tests
 
 Use a supported Node runtime (Node24 is used by CI) and `npm ci` for the locked Noble curves/hashes v2 graph. The custom blind-Schnorr verifier accepts canonical scalars and prime-order points with a nonidentity signer key, contains malformed-input/arithmetic failures, and has an independently derived fixed-transcript control. These checks do not repair the concurrent ROS limitation described above.
@@ -83,11 +76,30 @@ Use a supported Node runtime (Node24 is used by CI) and `npm ci` for the locked 
 
 <!-- BEGIN GENERATED FURTHER READING -->
 
+The research papers and specifications behind this lab: where each construction comes from, the attacks and analyses that test it, and the standards it follows. Each note says what that source adds to this lab.
+
 - **RSA blind signatures.** F. Denis, F. Jacobs, C. A. Wood. RSA Blind Signatures. RFC 9474, 2023. [doi:10.17487/RFC9474](https://doi.org/10.17487/RFC9474). The published RSA blind-signature protocol specification.
 - **RSA-PSS primitive.** K. Moriarty (editor), B. Kaliski, J. Jonsson, A. Rusch. PKCS #1: RSA Cryptography Specifications Version 2.2. RFC 8017, RFC Editor, 2016. [doi:10.17487/RFC8017](https://doi.org/10.17487/RFC8017). The RSA signature encoding and verification specification used with the blind-signature profile.
 - **Original blind-signature construction.** David Chaum. Blind Signatures for Untraceable Payments. Advances in Cryptology — Proceedings of CRYPTO 82, pp. 199–203, 1983. [doi:10.1007/978-1-4757-0602-4_18](https://doi.org/10.1007/978-1-4757-0602-4_18). Chaum’s original blind-signature construction supplies the foundation for obtaining a signature while hiding its message during issuance and for the e-cash learning path. The separate RFC 9474 reference defines the modern blind RSA-PSS profile actually implemented here.
+- **Security of Chaum's RSA blind signature.** Mihir Bellare, Chanathip Namprempre, David Pointcheval, Michael Semanko. The Power of RSA Inversion Oracles and the Security of Chaum's RSA-Based Blind Signature Scheme. Financial Cryptography (FC 2001), pp. 319–338, 2002. [doi:10.1007/3-540-46088-8_25](https://doi.org/10.1007/3-540-46088-8_25). Introduces the one-more-RSA-inversion problems and uses them to prove Chaum's RSA-based blind signature secure in the random-oracle model: the blinding that Exhibit 1 walks through, and the source of the one-more-RSA assumption that Exhibits 2 and 7 name.
+- **Security proof for blind RSA-PSS (RSA-BSSA).** Anna Lysyanskaya. Security Analysis of RSA-BSSA. Public-Key Cryptography – PKC 2023, pp. 251–280, 2023. [doi:10.1007/978-3-031-31368-4_10](https://doi.org/10.1007/978-3-031-31368-4_10). Analyses RSA-BSSA, the blind RSA-PSS scheme of Denis, Jacobs and Wood that became RFC 9474, and proves it one-more unforgeable in the random-oracle model under the one-more-RSA assumption: the proof model that Exhibits 2 and 7 keep apart from the 2026 delayed-target attack.
+- **Interactive attacks on blind Schnorr and the ROS problem.** Claus Peter Schnorr. Security of Blind Discrete Log Signatures against Interactive Attacks. Information and Communications Security (ICICS 2001), pp. 1–12, 2001. [doi:10.1007/3-540-45600-7_1](https://doi.org/10.1007/3-540-45600-7_1). Describes a parallel attack on blind Schnorr and blind Okamoto-Schnorr signatures in which ℓ sessions with the signer yield ℓ + 1 signatures, and ties security against it to the ROS problem: the assumption that Exhibit 7 explains for the textbook protocol of Exhibit 6.
+- **ROS attack on concurrent blind Schnorr.** Fabrice Benhamouda, Tancrède Lepoint, Julian Loss, Michele Orrù, Mariana Raykova. On the (in)Security of ROS. Journal of Cryptology 35(4), 2022. [doi:10.1007/s00145-022-09436-0](https://doi.org/10.1007/s00145-022-09436-0). Journal version of the EUROCRYPT 2021 paper that Exhibits 6 and 7 cite: it solves ROS in polynomial time once the number of concurrent sessions exceeds log p, which gives practical one-more forgeries against blind Schnorr signatures and makes the textbook protocol of Exhibit 6 unsafe under concurrent issuance.
 - **SHA-256 function specification.** National Institute of Standards and Technology (US). Secure Hash Standard (SHS). FIPS 180-4, NIST, 2015. [doi:10.6028/NIST.FIPS.180-4](https://doi.org/10.6028/NIST.FIPS.180-4). Defines SHA-384, used by this lab’s RFC 9474 RSA-PSS encoding. The signature padding and blind-signing protocol are separately specified by RFC 8017 and RFC 9474.
 
 <!-- END GENERATED FURTHER READING -->
 
 The page and this list share `src/reading.json`. Run `npm run reading:write` in the application directory after editing it; the build runs `npm run reading:check`. [The verification record](docs/doi-verification.json) records bibliographic metadata and editions. Existing cryptographic code and dated research claims are unchanged.
+
+## Related demos
+
+<!-- BEGIN GENERATED RELATED DEMOS -->
+
+- [RSA Forge](https://systemslibrarian.github.io/crypto-lab-rsa-forge/)
+- [MuSig Gate](https://systemslibrarian.github.io/crypto-lab-musig-gate/)
+- [Ed25519 Forge](https://systemslibrarian.github.io/crypto-lab-ed25519-forge/)
+- [Ring Sign](https://systemslibrarian.github.io/crypto-lab-ring-sign/)
+- [Pairing Gate](https://systemslibrarian.github.io/crypto-lab-pairing-gate/)
+- [PSI Gate](https://systemslibrarian.github.io/crypto-lab-psi-gate/)
+
+<!-- END GENERATED RELATED DEMOS -->

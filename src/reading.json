@@ -24,6 +24,38 @@
     "note": "Chaum’s original blind-signature construction supplies the foundation for obtaining a signature while hiding its message during issuance and for the e-cash learning path. The separate RFC 9474 reference defines the modern blind RSA-PSS profile actually implemented here."
   },
   {
+    "label": "Security of Chaum's RSA blind signature",
+    "citation": "Mihir Bellare, Chanathip Namprempre, David Pointcheval, Michael Semanko. The Power of RSA Inversion Oracles and the Security of Chaum's RSA-Based Blind Signature Scheme. Financial Cryptography (FC 2001), pp. 319–338, 2002.",
+    "doi": "10.1007/3-540-46088-8_25",
+    "catalogId": "CL29737",
+    "checkedUtc": "2026-12-23",
+    "note": "Introduces the one-more-RSA-inversion problems and uses them to prove Chaum's RSA-based blind signature secure in the random-oracle model: the blinding that Exhibit 1 walks through, and the source of the one-more-RSA assumption that Exhibits 2 and 7 name."
+  },
+  {
+    "label": "Security proof for blind RSA-PSS (RSA-BSSA)",
+    "citation": "Anna Lysyanskaya. Security Analysis of RSA-BSSA. Public-Key Cryptography – PKC 2023, pp. 251–280, 2023.",
+    "doi": "10.1007/978-3-031-31368-4_10",
+    "catalogId": "EP2022-0895",
+    "checkedUtc": "2026-12-23",
+    "note": "Analyses RSA-BSSA, the blind RSA-PSS scheme of Denis, Jacobs and Wood that became RFC 9474, and proves it one-more unforgeable in the random-oracle model under the one-more-RSA assumption: the proof model that Exhibits 2 and 7 keep apart from the 2026 delayed-target attack."
+  },
+  {
+    "label": "Interactive attacks on blind Schnorr and the ROS problem",
+    "citation": "Claus Peter Schnorr. Security of Blind Discrete Log Signatures against Interactive Attacks. Information and Communications Security (ICICS 2001), pp. 1–12, 2001.",
+    "doi": "10.1007/3-540-45600-7_1",
+    "catalogId": "CL29711",
+    "checkedUtc": "2026-12-23",
+    "note": "Describes a parallel attack on blind Schnorr and blind Okamoto-Schnorr signatures in which ℓ sessions with the signer yield ℓ + 1 signatures, and ties security against it to the ROS problem: the assumption that Exhibit 7 explains for the textbook protocol of Exhibit 6."
+  },
+  {
+    "label": "ROS attack on concurrent blind Schnorr",
+    "citation": "Fabrice Benhamouda, Tancrède Lepoint, Julian Loss, Michele Orrù, Mariana Raykova. On the (in)Security of ROS. Journal of Cryptology 35(4), 2022.",
+    "doi": "10.1007/s00145-022-09436-0",
+    "catalogId": "EP2020-0945",
+    "checkedUtc": "2026-12-23",
+    "note": "Journal version of the EUROCRYPT 2021 paper that Exhibits 6 and 7 cite: it solves ROS in polynomial time once the number of concurrent sessions exceeds log p, which gives practical one-more forgeries against blind Schnorr signatures and makes the textbook protocol of Exhibit 6 unsafe under concurrent issuance."
+  },
+  {
     "label": "SHA-256 function specification",
     "citation": "National Institute of Standards and Technology (US). Secure Hash Standard (SHS). FIPS 180-4, NIST, 2015.",
     "doi": "10.6028/NIST.FIPS.180-4",

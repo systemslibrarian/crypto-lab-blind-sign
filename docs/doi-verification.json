@@ -80,6 +80,80 @@
       "checkedUtc": "2026-12-22T01:48:05.580631+00:00",
       "catalogRowAtCheck": 43654,
       "catalogIdentityStatus": "Exact DOI and title matched against the current Master Catalog on 2026-12-22."
+    },
+    {
+      "doi": "10.1007/3-540-46088-8_25",
+      "title": "The Power of RSA Inversion Oracles and the Security of Chaum’s RSA-Based Blind Signature Scheme",
+      "authors": [
+        "Mihir Bellare",
+        "Chanathip Namprempre",
+        "David Pointcheval",
+        "Michael Semanko"
+      ],
+      "year": 2002,
+      "venue": "Financial Cryptography (FC 2001)",
+      "publisher": "Springer Science+Business Media",
+      "pages": "319-338",
+      "officialSource": "https://doi.org/10.1007/3-540-46088-8_25",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/3-540-46088-8_25",
+      "catalogId": "CL29737",
+      "citation": "Mihir Bellare, Chanathip Namprempre, David Pointcheval, Michael Semanko. The Power of RSA Inversion Oracles and the Security of Chaum's RSA-Based Blind Signature Scheme. Financial Cryptography (FC 2001), pp. 319–338, 2002.",
+      "checkedUtc": "2026-12-23"
+    },
+    {
+      "doi": "10.1007/978-3-031-31368-4_10",
+      "title": "Security Analysis of RSA-BSSA",
+      "authors": [
+        "Anna Lysyanskaya"
+      ],
+      "year": 2023,
+      "venue": "Public-Key Cryptography – PKC 2023",
+      "publisher": "Springer Science+Business Media",
+      "catalogYearNote": "The Master Catalog row gives 2022, the year of the ePrint version (2022/895); the PKC 2023 chapter behind this DOI is dated 2023.",
+      "pages": "251-280",
+      "officialSource": "https://doi.org/10.1007/978-3-031-31368-4_10",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/978-3-031-31368-4_10",
+      "catalogId": "EP2022-0895",
+      "citation": "Anna Lysyanskaya. Security Analysis of RSA-BSSA. Public-Key Cryptography – PKC 2023, pp. 251–280, 2023.",
+      "checkedUtc": "2026-12-23"
+    },
+    {
+      "doi": "10.1007/3-540-45600-7_1",
+      "title": "Security of Blind Discrete Log Signatures against Interactive Attacks",
+      "authors": [
+        "Claus Peter Schnorr"
+      ],
+      "year": 2001,
+      "venue": "Information and Communications Security (ICICS 2001)",
+      "publisher": "Springer Science+Business Media",
+      "pages": "1-12",
+      "officialSource": "https://doi.org/10.1007/3-540-45600-7_1",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/3-540-45600-7_1",
+      "catalogId": "CL29711",
+      "citation": "Claus Peter Schnorr. Security of Blind Discrete Log Signatures against Interactive Attacks. Information and Communications Security (ICICS 2001), pp. 1–12, 2001.",
+      "checkedUtc": "2026-12-23"
+    },
+    {
+      "doi": "10.1007/s00145-022-09436-0",
+      "title": "On the (in)Security of ROS",
+      "authors": [
+        "Fabrice Benhamouda",
+        "Tancrède Lepoint",
+        "Julian Loss",
+        "Michele Orrù",
+        "Mariana Raykova"
+      ],
+      "year": 2022,
+      "venue": "Journal of Cryptology",
+      "publisher": "Springer Science+Business Media",
+      "volume": "35",
+      "issue": "4",
+      "catalogYearNote": "The Master Catalog row gives 2020, the year of the ePrint version (2020/945); the Journal of Cryptology article behind this DOI is dated 2022. It is the journal version of the EUROCRYPT 2021 paper (doi:10.1007/978-3-030-77870-5_2).",
+      "officialSource": "https://doi.org/10.1007/s00145-022-09436-0",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/s00145-022-09436-0",
+      "catalogId": "EP2020-0945",
+      "citation": "Fabrice Benhamouda, Tancrède Lepoint, Julian Loss, Michele Orrù, Mariana Raykova. On the (in)Security of ROS. Journal of Cryptology 35(4), 2022.",
+      "checkedUtc": "2026-12-23"
     }
   ],
   "catalogSelection": {

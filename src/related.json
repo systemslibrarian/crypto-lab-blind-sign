@@ -1,0 +1,26 @@
+[
+  {
+    "id": "rsa-forge",
+    "title": "RSA Forge"
+  },
+  {
+    "id": "musig-gate",
+    "title": "MuSig Gate"
+  },
+  {
+    "id": "ed25519-forge",
+    "title": "Ed25519 Forge"
+  },
+  {
+    "id": "ring-sign",
+    "title": "Ring Sign"
+  },
+  {
+    "id": "pairing-gate",
+    "title": "Pairing Gate"
+  },
+  {
+    "id": "psi-gate",
+    "title": "PSI Gate"
+  }
+]
