@@ -139,6 +139,7 @@
     <div id="aria-live-polite" class="sr-only" aria-live="polite" aria-atomic="true"></div>
     <div id="aria-live-assertive" class="sr-only" aria-live="assertive" aria-atomic="true"></div>
 
+    <div class="lab-column">
     <header class="cl-hero">
       <div class="cl-hero-main">
         <h1 class="cl-hero-title">Blind Signatures</h1>
@@ -151,15 +152,15 @@
       </aside>
     </header>
 
-    <nav class="panel-nav" aria-label="Exhibit navigation">
-      <div class="tab-list" role="tablist" aria-label="Blind signature exhibits">
-        <button class="tab-btn active" role="tab" id="tab-protocol" aria-selected="true" aria-controls="protocol" data-panel="protocol">The Protocol</button>
-        <button class="tab-btn" role="tab" id="tab-rfc9474" aria-selected="false" aria-controls="rfc9474" data-panel="rfc9474" tabindex="-1">RFC 9474 Blind RSA</button>
-        <button class="tab-btn" role="tab" id="tab-cash" aria-selected="false" aria-controls="cash" data-panel="cash" tabindex="-1">Chaum's E-Cash</button>
-        <button class="tab-btn" role="tab" id="tab-voting" aria-selected="false" aria-controls="voting" data-panel="voting" tabindex="-1">Anonymous Voting</button>
-        <button class="tab-btn" role="tab" id="tab-credentials" aria-selected="false" aria-controls="credentials" data-panel="credentials" tabindex="-1">Signed Bearer Claims</button>
-        <button class="tab-btn" role="tab" id="tab-schnorr" aria-selected="false" aria-controls="schnorr" data-panel="schnorr" tabindex="-1">Schnorr Blind (EC)</button>
-        <button class="tab-btn" role="tab" id="tab-compare" aria-selected="false" aria-controls="compare" data-panel="compare" tabindex="-1">RSA vs EC Blind</button>
+    <nav aria-label="Exhibit navigation">
+      <div class="exhibit-strip" role="tablist" aria-label="Blind signature exhibits">
+        <button class="exhibit-strip-item active" role="tab" id="tab-protocol" aria-selected="true" aria-controls="protocol" data-panel="protocol"><span class="exhibit-strip-num" aria-hidden="true">01</span> The Protocol</button>
+        <button class="exhibit-strip-item" role="tab" id="tab-rfc9474" aria-selected="false" aria-controls="rfc9474" data-panel="rfc9474" tabindex="-1"><span class="exhibit-strip-num" aria-hidden="true">02</span> RFC 9474 Blind RSA</button>
+        <button class="exhibit-strip-item" role="tab" id="tab-cash" aria-selected="false" aria-controls="cash" data-panel="cash" tabindex="-1"><span class="exhibit-strip-num" aria-hidden="true">03</span> Chaum's E-Cash</button>
+        <button class="exhibit-strip-item" role="tab" id="tab-voting" aria-selected="false" aria-controls="voting" data-panel="voting" tabindex="-1"><span class="exhibit-strip-num" aria-hidden="true">04</span> Anonymous Voting</button>
+        <button class="exhibit-strip-item" role="tab" id="tab-credentials" aria-selected="false" aria-controls="credentials" data-panel="credentials" tabindex="-1"><span class="exhibit-strip-num" aria-hidden="true">05</span> Signed Bearer Claims</button>
+        <button class="exhibit-strip-item" role="tab" id="tab-schnorr" aria-selected="false" aria-controls="schnorr" data-panel="schnorr" tabindex="-1"><span class="exhibit-strip-num" aria-hidden="true">06</span> Schnorr Blind (EC)</button>
+        <button class="exhibit-strip-item" role="tab" id="tab-compare" aria-selected="false" aria-controls="compare" data-panel="compare" tabindex="-1"><span class="exhibit-strip-num" aria-hidden="true">07</span> RSA vs EC Blind</button>
       </div>
     </nav>
 
@@ -207,10 +208,10 @@
 
 <!-- END GENERATED RELATED DEMOS -->
 
-<footer class="site-footer" role="contentinfo">
-      <p class="footer-links">Related demos: <a href="https://systemslibrarian.github.io/crypto-lab-ring-sign/" target="_blank" rel="noopener noreferrer">another privacy-preserving signature, providing signer anonymity and unlinkability via ring signatures</a> · <a href="https://systemslibrarian.github.io/crypto-lab-rsa-forge/" target="_blank" rel="noopener noreferrer">the RSA primitive (OAEP/PSS/PKCS#1) underlying the RSA blind signature construction</a> · <a href="https://systemslibrarian.github.io/crypto-lab-ed25519-forge/" target="_blank" rel="noopener noreferrer">the EdDSA/Schnorr signature scheme that the Schnorr-blind exhibit builds on</a> · <a href="https://systemslibrarian.github.io/crypto-lab-pairing-gate/" target="_blank" rel="noopener noreferrer">BLS signatures, another advanced signature primitive with aggregation</a> · <a href="https://systemslibrarian.github.io/crypto-lab-psi-gate/" target="_blank" rel="noopener noreferrer">privacy-preserving protocol over ristretto255 in the same unlinkability family</a></p>
-      <p>So whether you eat or drink or whatever you do, do it all for the glory of God. &mdash; 1 Corinthians 10:31</p>
+    <footer class="scripture-footer">
+      <p>So whether you eat or drink or whatever you do, do it all for the glory of God. — 1 Corinthians 10:31</p>
     </footer>
+    </div>
 
     <script type="module" src="/src/main.ts"></script>
   </body>

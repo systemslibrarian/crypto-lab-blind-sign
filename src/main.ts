@@ -70,8 +70,20 @@ function activateTab(tab: HTMLButtonElement): void {
   document.getElementById(panelId)?.classList.add('active');
 }
 
+/** Bring a shown panel's top to just under the sticky site bar. */
+function scrollPanelUnderBar(tab: HTMLButtonElement): void {
+  const panel = tab.dataset.panel ? document.getElementById(tab.dataset.panel) : null;
+  if (!panel) return;
+  const bar = document.querySelector<HTMLElement>('.cl-topbar');
+  const offset = (bar ? bar.getBoundingClientRect().height : 0) + 8;
+  window.scrollTo({ top: panel.getBoundingClientRect().top + window.scrollY - offset });
+}
+
 for (const tab of tabs) {
-  tab.addEventListener('click', () => activateTab(tab));
+  tab.addEventListener('click', () => {
+    activateTab(tab);
+    scrollPanelUnderBar(tab);
+  });
 }
 
 const tablist = document.querySelector<HTMLElement>('[role="tablist"]');
