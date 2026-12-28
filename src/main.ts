@@ -482,7 +482,7 @@ function renderExhibits(): void {
           and it involves no search whatsoever &mdash; the forgery falls out of linear algebra. The headline result
           is <strong>&#8467; sessions in, &#8467;+1 signatures out</strong>: one more signature than the signer
           ever issued, which is exactly what a one-more-forgery is. Before that, Wagner's generalised-birthday
-          algorithm already gave a sub-exponential attack at any dimension; ROS made it polynomial.</p>
+          algorithm already gave a sub-exponential attack when enough sessions are open. The 2021 algorithm needs only polynomial time.</p>
         <p class="why-punch">The honest version of that cell reads: <em>blind Schnorr as shown here is
           unforgeable only if signing sessions are strictly sequential, or capped far below the ROS
           dimension.</em> Limiting concurrency changes the attack model; it is not a general production-security

@@ -1,38 +1,38 @@
 {
-  "recordedAt": "2026-12-28T01:17:37.068Z",
+  "recordedAt": "2026-12-28T15:53:33.350Z",
   "testFile": "src/challenge",
   "sourceSha256": "b3c870037a5569b573eb1d5197d941a29f455d81245c04ba77714ec30f837603",
-  "baselineArtifactSha256": "ed8916ccaa08dc37b28d7978536212aca0a3155eb13821e06746ac10e8053a5f",
-  "restoredArtifactSha256": "ed8916ccaa08dc37b28d7978536212aca0a3155eb13821e06746ac10e8053a5f",
+  "baselineArtifactSha256": "f409f21df10cbfa721e7cb2e41b76cb4d775da52e912d93e138cfebee4390157",
+  "restoredArtifactSha256": "f409f21df10cbfa721e7cb2e41b76cb4d775da52e912d93e138cfebee4390157",
   "mutations": [
     {
       "name": "a game with a wrong prediction is won",
       "file": "src/challenge/scenario-game.ts",
-      "artifactSha256": "c0ec46855dcb200cb88f0ebdc6cd5346f61ba7ba6d3197c1e237e4918f9e8c10",
+      "artifactSha256": "155e1ee47752e351a705396e1efae6eb5c32a6a44b8bbfdba256faa380808814",
       "failedTest": "is won only when every prediction is right"
     },
     {
       "name": "a wrong prediction counts as right",
       "file": "src/challenge/which-check-stops-it.ts",
-      "artifactSha256": "e9a0d733809adf3b8bdb5c49822d49d11f02321688815ff2f014ca88ae2869ea",
+      "artifactSha256": "2ecf9e7d3791185f6f7e375ae23bce39c8f8173d4f54ba00c3956404e429b1da",
       "failedTest": "is won in fresh games by asking both checks, and never by asking the signature only"
     },
     {
       "name": "every signature is unblinded",
       "file": "src/challenge/which-check-stops-it.ts",
-      "artifactSha256": "d7c3183a18b609f8bda3b3db2fb74331aaeca6f2b8665d43b25846e2f55fbbcc",
+      "artifactSha256": "e2b9c39e0cd8145d9b741b1b2f556c3c11f7e0aced6f972e8fa5a1973acf127d",
       "failedTest": "reproduces every attempt that was worked out by hand, with real blind signatures"
     },
     {
       "name": "the ledger never remembers",
       "file": "src/challenge/which-check-stops-it.ts",
-      "artifactSha256": "9acdbb7f18123880618ba299d524b42632fa509e57385269688bd1002258a8bd",
+      "artifactSha256": "70a7c6fd9be78005473414078b54cd8ab0f7b2cf43dbb0d4448aa31446f74d9d",
       "failedTest": "reproduces every attempt that was worked out by hand, with real blind signatures"
     },
     {
       "name": "every place trusts the bank",
       "file": "src/challenge/which-check-stops-it.ts",
-      "artifactSha256": "398a70dc24c9fad4ab731a79f3411fc264ab99e3d44b92f3691b1d52440aefe7",
+      "artifactSha256": "b2af4f6171a61f5fa4c7ace182b6aef14cb76052557e93e3051f2c25d286d50e",
       "failedTest": "reproduces every attempt that was worked out by hand, with real blind signatures"
     }
   ],
