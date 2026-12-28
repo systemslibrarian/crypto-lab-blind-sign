@@ -26,6 +26,8 @@ import {
   type Rfc9474Issuer,
   type BlindResult
 } from './rfc9474';
+import { getIssuers } from './challenge/which-check-stops-it';
+import { mountBlindSignChallenge } from './student-challenge';
 
 const state = {
   ecash: {
@@ -120,6 +122,12 @@ wireVotingExhibit();
 wireCredentialExhibit();
 wireSchnorrExhibit();
 wireCompareExhibit();
+
+const challengeTab = document.querySelector<HTMLButtonElement>('#tab-challenge')!;
+// The Challenge needs three long-lived issuers. Make them when its tab opens, so that the first game
+// does not wait. If that fails, the first game tries again and reports the error.
+challengeTab.addEventListener('click', () => void getIssuers().catch(() => undefined));
+mountBlindSignChallenge(document.querySelector<HTMLElement>('#challenge')!, () => challengeTab.click());
 
 // ── Shared helpers ────────────────────────────────────────────
 function announce(message: string): void {

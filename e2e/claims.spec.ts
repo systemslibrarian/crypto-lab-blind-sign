@@ -681,13 +681,13 @@ test('comparison: both engines really run, the table cells agree with the log, a
 // Navigation the README promises a reader can drive
 // ════════════════════════════════════════════════════════════════
 
-test('all seven exhibits are reachable, exactly one at a time, by click and by arrow key', async ({ page }) => {
+test('all seven exhibits and the Challenge are reachable, exactly one at a time, by click and by arrow key', async ({ page }) => {
   await page.goto('.');
   const tabs = page.locator('[role="tab"]');
-  await expect(tabs).toHaveCount(7);
+  await expect(tabs).toHaveCount(8);
 
   const ids = await tabs.evaluateAll((els) => els.map((e) => e.getAttribute('aria-controls') ?? ''));
-  expect(ids).toEqual(['protocol', 'rfc9474', 'cash', 'voting', 'credentials', 'schnorr', 'compare']);
+  expect(ids).toEqual(['protocol', 'rfc9474', 'cash', 'voting', 'credentials', 'schnorr', 'compare', 'challenge']);
 
   for (const id of ids) {
     await page.locator(`#tab-${id}`).click();
@@ -701,14 +701,14 @@ test('all seven exhibits are reachable, exactly one at a time, by click and by a
   }
 
   // Arrow keys move the selection and wrap around.
-  await page.locator('#tab-compare').press('ArrowRight');
+  await page.locator('#tab-challenge').press('ArrowRight');
   await expect(page.locator('#tab-protocol')).toHaveAttribute('aria-selected', 'true');
   await page.locator('#tab-protocol').press('ArrowLeft');
-  await expect(page.locator('#tab-compare')).toHaveAttribute('aria-selected', 'true');
-  await page.locator('#tab-compare').press('Home');
+  await expect(page.locator('#tab-challenge')).toHaveAttribute('aria-selected', 'true');
+  await page.locator('#tab-challenge').press('Home');
   await expect(page.locator('#tab-protocol')).toHaveAttribute('aria-selected', 'true');
   await page.locator('#tab-protocol').press('End');
-  await expect(page.locator('#tab-compare')).toHaveAttribute('aria-selected', 'true');
+  await expect(page.locator('#tab-challenge')).toHaveAttribute('aria-selected', 'true');
 });
 
 test('changing the number mode or RFC variant retires a pending request', async ({ page }) => {

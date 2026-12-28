@@ -1,0 +1,314 @@
+{
+ "about": "Attempts with answers worked out by hand. The page and the kit both have to reproduce them.",
+ "scenarios": [
+  {
+   "why": "The attempts of the page: a coin spent twice, a made-up signature on a coin and on a ballot, and an altered claim.",
+   "signatures": [
+    {
+     "signature": "S1",
+     "signed_by": "bank",
+     "signed_text": "coin-111",
+     "unblinded": true
+    },
+    {
+     "signature": "S2",
+     "signed_by": "voting_authority",
+     "signed_text": "ballot-222",
+     "unblinded": true
+    },
+    {
+     "signature": "S3",
+     "signed_by": "credential_issuer",
+     "signed_text": "over18=true",
+     "unblinded": true
+    },
+    {
+     "signature": "S4",
+     "signed_by": "nobody",
+     "signed_text": null,
+     "unblinded": false
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": "P1",
+     "place": "merchant",
+     "text": "coin-111",
+     "signature": "S1"
+    },
+    {
+     "attempt": "P2",
+     "place": "merchant",
+     "text": "coin-111",
+     "signature": "S1"
+    },
+    {
+     "attempt": "P3",
+     "place": "merchant",
+     "text": "coin-111",
+     "signature": "S4"
+    },
+    {
+     "attempt": "P4",
+     "place": "ballot_box",
+     "text": "ballot-222",
+     "signature": "S4"
+    },
+    {
+     "attempt": "P5",
+     "place": "ballot_box",
+     "text": "ballot-222",
+     "signature": "S2"
+    },
+    {
+     "attempt": "P6",
+     "place": "ballot_box",
+     "text": "ballot-222",
+     "signature": "S2"
+    },
+    {
+     "attempt": "P7",
+     "place": "credential_checker",
+     "text": "over21=true",
+     "signature": "S3"
+    },
+    {
+     "attempt": "P8",
+     "place": "credential_checker",
+     "text": "over18=true",
+     "signature": "S3"
+    }
+   ],
+   "outcomes": [
+    "accepted",
+    "ledger",
+    "signature",
+    "signature",
+    "accepted",
+    "ledger",
+    "signature",
+    "accepted"
+   ],
+   "because": [
+    "Valid, and not used before.",
+    "Valid, but this coin was accepted in P1.",
+    "Nobody signed this value.",
+    "Nobody signed this value.",
+    "Valid. The refused attempt P4 did not use up the ballot.",
+    "Valid, but this ballot was accepted in P5.",
+    "The signature is on another claim.",
+    "Valid."
+   ]
+  },
+  {
+   "why": "A refused attempt does not use up a coin, a claim can be shown again, and the signature check comes first.",
+   "signatures": [
+    {
+     "signature": "S1",
+     "signed_by": "bank",
+     "signed_text": "coin-300",
+     "unblinded": false
+    },
+    {
+     "signature": "S2",
+     "signed_by": "bank",
+     "signed_text": "coin-300",
+     "unblinded": true
+    },
+    {
+     "signature": "S3",
+     "signed_by": "credential_issuer",
+     "signed_text": "student=true",
+     "unblinded": true
+    },
+    {
+     "signature": "S4",
+     "signed_by": "voting_authority",
+     "signed_text": "coin-300",
+     "unblinded": true
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": "P1",
+     "place": "merchant",
+     "text": "coin-300",
+     "signature": "S1"
+    },
+    {
+     "attempt": "P2",
+     "place": "merchant",
+     "text": "coin-300",
+     "signature": "S4"
+    },
+    {
+     "attempt": "P3",
+     "place": "merchant",
+     "text": "coin-300",
+     "signature": "S2"
+    },
+    {
+     "attempt": "P4",
+     "place": "merchant",
+     "text": "coin-300",
+     "signature": "S2"
+    },
+    {
+     "attempt": "P5",
+     "place": "credential_checker",
+     "text": "student=true",
+     "signature": "S3"
+    },
+    {
+     "attempt": "P6",
+     "place": "credential_checker",
+     "text": "student=true",
+     "signature": "S3"
+    },
+    {
+     "attempt": "P7",
+     "place": "merchant",
+     "text": "coin-300",
+     "signature": "S1"
+    },
+    {
+     "attempt": "P8",
+     "place": "credential_checker",
+     "text": "student=true",
+     "signature": "S4"
+    }
+   ],
+   "outcomes": [
+    "signature",
+    "signature",
+    "accepted",
+    "ledger",
+    "accepted",
+    "accepted",
+    "signature",
+    "signature"
+   ],
+   "because": [
+    "The blinding was not removed.",
+    "The voting authority signed it, not the bank.",
+    "Valid, and the two refused attempts did not use up the coin.",
+    "Valid, but this coin was accepted in P3.",
+    "Valid.",
+    "Valid, and the credential checker keeps no ledger.",
+    "The coin is used and the signature is not valid. The signature check comes first.",
+    "The voting authority signed another text."
+   ]
+  },
+  {
+   "why": "Each place trusts only its own issuer, and each signature fits only its own text.",
+   "signatures": [
+    {
+     "signature": "S1",
+     "signed_by": "bank",
+     "signed_text": "coin-400",
+     "unblinded": true
+    },
+    {
+     "signature": "S2",
+     "signed_by": "bank",
+     "signed_text": "coin-401",
+     "unblinded": true
+    },
+    {
+     "signature": "S3",
+     "signed_by": "bank",
+     "signed_text": "ballot-500",
+     "unblinded": true
+    },
+    {
+     "signature": "S4",
+     "signed_by": "voting_authority",
+     "signed_text": "ballot-500",
+     "unblinded": true
+    },
+    {
+     "signature": "S5",
+     "signed_by": "bank",
+     "signed_text": "over18=true",
+     "unblinded": true
+    },
+    {
+     "signature": "S6",
+     "signed_by": "credential_issuer",
+     "signed_text": "over18=true",
+     "unblinded": false
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": "P1",
+     "place": "merchant",
+     "text": "coin-401",
+     "signature": "S1"
+    },
+    {
+     "attempt": "P2",
+     "place": "merchant",
+     "text": "coin-400",
+     "signature": "S1"
+    },
+    {
+     "attempt": "P3",
+     "place": "merchant",
+     "text": "coin-401",
+     "signature": "S2"
+    },
+    {
+     "attempt": "P4",
+     "place": "ballot_box",
+     "text": "ballot-500",
+     "signature": "S3"
+    },
+    {
+     "attempt": "P5",
+     "place": "ballot_box",
+     "text": "ballot-500",
+     "signature": "S4"
+    },
+    {
+     "attempt": "P6",
+     "place": "credential_checker",
+     "text": "over18=true",
+     "signature": "S5"
+    },
+    {
+     "attempt": "P7",
+     "place": "credential_checker",
+     "text": "over18=true",
+     "signature": "S6"
+    },
+    {
+     "attempt": "P8",
+     "place": "ballot_box",
+     "text": "ballot-500",
+     "signature": "S4"
+    }
+   ],
+   "outcomes": [
+    "signature",
+    "accepted",
+    "accepted",
+    "signature",
+    "accepted",
+    "signature",
+    "signature",
+    "ledger"
+   ],
+   "because": [
+    "The signature is on coin-400.",
+    "Valid, and not used before.",
+    "Valid, and not used before.",
+    "The bank signed this ballot, not the voting authority.",
+    "Valid, and not used before.",
+    "The bank signed this claim, not the credential issuer.",
+    "The blinding was not removed.",
+    "Valid, but this ballot was accepted in P5."
+   ]
+  }
+ ]
+}

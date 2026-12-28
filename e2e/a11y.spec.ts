@@ -78,13 +78,14 @@ async function settle(page: Page): Promise<void> {
 async function revealAll(page: Page): Promise<void> {
   await page.evaluate(() => {
     // Open any native disclosure widgets.
-    for (const details of document.querySelectorAll('details')) {
+    // The Challenge has its own axe test, in its real states (challenge.spec.ts).
+    for (const details of document.querySelectorAll<HTMLDetailsElement>('details:not(#challenge *)')) {
       details.open = true;
     }
     // Tab panels are hidden with `.panel { display:none }` and revealed only
     // when they carry `.active`. Reveal every panel so hidden exhibit content
     // (which the visible-only scan would otherwise skip) is scanned too.
-    for (const panel of document.querySelectorAll('.panel')) {
+    for (const panel of document.querySelectorAll('.panel:not(#challenge)')) {
       panel.classList.add('active');
     }
   });
