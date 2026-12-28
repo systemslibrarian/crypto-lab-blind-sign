@@ -308,7 +308,7 @@ main {
   margin-top: 0;
 }
 
-.verdict {
+.verdict:where(:not(#challenge *)) {
   display: inline-flex;
   align-items: center;
   min-height: 1.6em;
@@ -320,17 +320,17 @@ main {
   text-transform: uppercase;
 }
 
-.verdict:empty {
+.verdict:empty:where(:not(#challenge *)) {
   display: none;
 }
 
-.verdict.pass {
+.verdict.pass:where(:not(#challenge *)) {
   background-color: color-mix(in srgb, var(--color-primary) 18%, transparent);
   color: var(--color-primary);
   border: 1px solid var(--color-primary);
 }
 
-.verdict.fail {
+.verdict.fail:where(:not(#challenge *)) {
   background-color: color-mix(in srgb, var(--color-danger) 18%, transparent);
   color: var(--color-danger);
   border: 1px solid var(--color-danger);
